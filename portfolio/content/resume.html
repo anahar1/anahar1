@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Anish Nahar, résumé</title>
+    <style>
+      @font-face { font-family: "Anybody"; src: url("../public/assets/fonts/anybody.woff2"); font-weight: 500 900; font-stretch: 100% 125%; }
+      @font-face { font-family: "Atkinson"; src: url("../public/assets/fonts/atkinson.woff2"); font-weight: 400 700; }
+      @page { size: Letter; margin: 0; }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body { width: 8.5in; height: 11in; padding: 0.5in 0.6in 0.4in; font: 10.2pt/1.4 "Atkinson", sans-serif; color: #17182c; }
+      header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 0.17in; }
+      h1 { font: 850 27pt/0.95 "Anybody"; font-stretch: 114%; letter-spacing: -0.02em; color: #2440e6; }
+      header p { text-align: right; line-height: 1.42; }
+      a { color: inherit; text-decoration: none; }
+      h2 { font: 800 11.5pt/1 "Anybody"; font-stretch: 110%; color: #2440e6; margin: 0.15in 0 0.07in; }
+      .job { margin-bottom: 0.085in; }
+      .top { display: flex; justify-content: space-between; gap: 12px; }
+      h3 { font-size: 10.8pt; font-weight: 700; }
+      h3 span { font-weight: 400; }
+      ul { padding-left: 0.15in; }
+      li { margin-top: 1.5pt; }
+      dl { display: grid; grid-template-columns: 1.12in 1fr; gap: 2pt 0; }
+      dt { font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Anish<br />Nahar</h1>
+      <p>
+        <a href="mailto:anahar1@asu.edu">anahar1@asu.edu</a><br />
+        <a href="https://anahar1.github.io">anahar1.github.io</a><br />
+        <a href="https://www.linkedin.com/in/anishnahar/">linkedin.com/in/anishnahar</a><br />
+        <a href="https://github.com/anahar1">github.com/anahar1</a>
+      </p>
+    </header>
+
+    <h2>Experience</h2>
+    <div class="job">
+      <div class="top"><h3>Software and DevOps Engineer<span>, ActualFood LLC</span></h3><span>Aug 2024 to present</span></div>
+      <ul>
+        <li>Build full-stack features for a nutrition platform in Svelte, Node.js and MongoDB: profiles, search, meal planning, messaging, and version history with multi-user editing. More than 300 merged pull requests.</li>
+        <li>Took the platform through several major framework upgrades, including the test and build setup.</li>
+        <li>Improve search quality and speed, database queries and seeding, and add AI-assisted features to the authoring tools.</li>
+        <li>Since January 2026, also DevOps: leading contributor to an internal control plane that provisions cloud servers with Terraform, configures them with Ansible, and deploys and rolls back containerized apps from one dashboard.</li>
+        <li>Built its backup and recovery backend, and maintain Docker images, CI/CD pipelines and staging environments.</li>
+        <li>Review teammates’ pull requests for correctness, security and performance.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="top"><h3>Mobile Developer<span>, Grassroot, LLC</span></h3><span>May 2024 to Aug 2024</span></div>
+      <ul>
+        <li>Developed for both mobile platforms: the iOS app in Xcode and the Android app in React Native.</li>
+        <li>Integrated the Stripe API to bring payments into the apps.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="top"><h3>Summer Research Intern<span>, Arizona State University</span></h3><span>May 2023 to Aug 2023</span></div>
+      <ul>
+        <li>Built agent-based simulations in Python from a game-theory model of censorship, parallelized to run on 300+ network graphs.</li>
+        <li>Analyzed 30,000+ data points from Twitter and EU datasets, and charted results with Matplotlib and NetworkX.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <div class="top"><h3>Community Assistant<span>, Arizona State University</span></h3><span>Jan 2022 to May 2023</span></div>
+      <ul><li>Ran programs for 65 residents and was a first point of contact for more than 150 students.</li></ul>
+    </div>
+
+    <h2>Projects</h2>
+    <div class="job">
+      <ul>
+        <li><b>Sentinel.</b> Turns existing CCTV into a live monitor for restricted areas, item counts and machine uptime. Python, ONNX object detection, web dashboard, on-site agents reporting to a central hub. Working prototype.</li>
+        <li><b>Creamica Gelato.</b> Live site for a gelato shop in three languages, with Blender renders and a WebGL hero. <a href="https://creamicagelato.com">creamicagelato.com</a></li>
+        <li><b>Product design and 3D printing.</b> A latching poker case with lift-out trays, and a board-game table that folds into a book, designed for an FDM printer and load-tested in simulation.</li>
+      </ul>
+    </div>
+
+    <h2>Education</h2>
+    <div class="job">
+      <div class="top"><h3>B.S. Computer Science (Cybersecurity)<span>, Arizona State University, Barrett Honors College</span></h3><span>2020 to 2024</span></div>
+      <ul>
+        <li>Summa cum laude, GPA 4.0.</li>
+        <li>Honors thesis: “Strategic Analysis of Censorship and Dissent”. <a href="https://keep.lib.asu.edu/items/192866">keep.lib.asu.edu/items/192866</a></li>
+      </ul>
+    </div>
+
+    <h2>Skills</h2>
+    <dl>
+      <dt>Languages</dt><dd>JavaScript, TypeScript, Python, Java, C++, SQL, Bash</dd>
+      <dt>Web and mobile</dt><dd>Svelte, React, React Native, Node.js, Meteor, Flask, Xcode, Stripe API, Three.js</dd>
+      <dt>Infrastructure</dt><dd>Docker, Terraform, Ansible, GitHub Actions, GitLab CI, Linux, Cloudflare, MongoDB, MySQL</dd>
+      <dt>Making</dt><dd>3D design for print, FDM printing, Blender, Photoshop, Illustrator, Premiere Pro</dd>
+    </dl>
+  </body>
+</html>

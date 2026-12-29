@@ -1,0 +1,219 @@
+{
+  "url": "https://anahar1.github.io/",
+  "domain": "",
+  "email": "anahar1@asu.edu",
+  "builds": [
+    {
+      "id": "poker-case",
+      "name": "Poker case",
+      "title": "Poker night in a case",
+      "status": "Most parts printed",
+      "text": "A carry case for chips, cards and the dealer button. Latches, trays and handle are all printed parts, sized to come off a 256 mm bed, and the lid carries a chart of winning hands.",
+      "made": "3D design, matte PLA, Elegoo Centauri Carbon 2",
+      "print": "case",
+      "view": {
+        "turn": -32,
+        "tilt": 27,
+        "zoom": 1.12
+      },
+      "ground": "#0e6b4c",
+      "ink": "#f3fbf2",
+      "plate": "#0a5239",
+      "ask": "Ask for one like this",
+      "how": [
+        "Two shells hinge on a pair of long screws and close with two printed latches.",
+        "The chip and card trays lift out, and the chart of hands clicks into the lid.",
+        "The print above is sliced from the case’s own design file."
+      ]
+    },
+    {
+      "id": "book-table",
+      "name": "Hex & Harbour",
+      "title": "A game table that folds into a book",
+      "status": "Designed, first print next",
+      "text": "Open the covers and it becomes a table for hex-tile board games, with trays that catch the dice and a printed coast with docks. The boat here follows the outline in the real part file.",
+      "made": "3D design, load checks, print files",
+      "print": "harbour",
+      "view": {
+        "turn": 28,
+        "tilt": 38,
+        "zoom": 1.08
+      },
+      "ground": "#a9def0",
+      "ink": "#0b2a4a",
+      "plate": "#86c6dd",
+      "ask": "Tell me when it’s ready",
+      "how": [
+        "Open the book, slide the lock through the spine and swing the struts down. Now it stands.",
+        "It has five heights, from flat on the floor to a low table.",
+        "It holds the tiles and pieces from the game you already own.",
+        "Legs, hinge and lock have been load-tested in simulation. A real print comes next."
+      ]
+    },
+    {
+      "id": "sentinel",
+      "name": "Sentinel",
+      "title": "Cameras that notice things",
+      "status": "Working prototype",
+      "text": "Sentinel turns the CCTV a site already has into a live monitor. Who walked into a restricted area, how many crates left the dock, is the machine still running? The video never has to leave the building.",
+      "made": "Python, computer vision, live dashboard",
+      "print": "camera",
+      "view": {
+        "turn": -52,
+        "tilt": 15,
+        "zoom": 1.12
+      },
+      "ground": "#1b2140",
+      "ink": "#eef1ff",
+      "plate": "#2a3260",
+      "shot": {
+        "src": "assets/sentinel.webp",
+        "alt": "Sentinel dashboard with five camera feeds, open alerts, item counts and machine uptime",
+        "width": 1140,
+        "height": 700
+      },
+      "ask": "Ask for a demo",
+      "how": [
+        "Draw a zone or a line on the camera’s own picture, then say what should raise an alert.",
+        "It watches restricted areas, counts items across a line, tracks machine uptime and spots empty workstations.",
+        "It counted 278 of 278 crates in generated test clips. It has not met a real site’s cameras yet."
+      ]
+    },
+    {
+      "id": "creamica",
+      "name": "Creamica Gelato",
+      "title": "A gelato cone you can spin",
+      "status": "Live",
+      "text": "The website for a gelato shop in Nashik. Every scoop is a 3D render, the cone on the first screen turns, and the whole page reads in English, Hindi and Marathi.",
+      "made": "Blender, WebGL, GSAP, Cloudflare",
+      "print": "cone",
+      "view": {
+        "turn": 10,
+        "tilt": 12,
+        "zoom": 1.0
+      },
+      "ground": "#cfdca4",
+      "ink": "#3d170b",
+      "plate": "#b4c485",
+      "links": [
+        {
+          "label": "Visit creamicagelato.com",
+          "href": "https://creamicagelato.com"
+        }
+      ],
+      "ask": "Ask about a site like this",
+      "how": [
+        "The cone was modelled and rendered in Blender, then turned into a short film drawn through WebGL.",
+        "The whole menu lives in one file, so a new flavour updates every page and language at once.",
+        "If a visitor prefers less motion, the page holds still."
+      ]
+    },
+    {
+      "id": "thesis",
+      "name": "Censorship thesis",
+      "title": "Why people stay quiet",
+      "status": "Published 2024",
+      "text": "My honors thesis at Arizona State models the standoff between people and an authority that censors them. In a network like this one, everybody complies, holds back or speaks up, and the simulations look for what tips them over.",
+      "made": "Game theory, agent-based simulation, Python",
+      "print": "crowd",
+      "view": {
+        "turn": 14,
+        "tilt": 30,
+        "zoom": 1.1
+      },
+      "ground": "#0f4a56",
+      "ink": "#f0faf7",
+      "plate": "#0b3a44",
+      "links": [
+        {
+          "label": "Read the thesis",
+          "href": "https://keep.lib.asu.edu/items/192866"
+        }
+      ],
+      "how": [
+        "The tall orange figures speak up, the yellow ones hold back, the small blue ones comply.",
+        "Surveillance, punishment, tolerance and a person’s own boldness decide which one you become.",
+        "Joshua Daymude advised the thesis, with Stephanie Forrest on the committee."
+      ]
+    },
+    {
+      "id": "display-glasses",
+      "name": "Display glasses",
+      "title": "Glasses with a screen inside",
+      "status": "Next build",
+      "text": "Next on the bench: everyday frames with a small display in view. The print stops partway because this one isn’t built yet. The faint part is the plan.",
+      "print": "glasses",
+      "stopAt": 0.52,
+      "view": {
+        "turn": 24,
+        "tilt": 20,
+        "zoom": 1.12
+      },
+      "ground": "#ffb9cd",
+      "ink": "#3b0a24",
+      "plate": "#f79ab6",
+      "ask": "Follow this build"
+    }
+  ],
+  "shelf": [
+    {
+      "name": "Connect Campus",
+      "year": "2024",
+      "text": "Job matching for students, with résumé screening. Built at YHack with a team of three."
+    },
+    {
+      "name": "Ad-blocking browser",
+      "year": "2023",
+      "text": "A desktop browser in C++ and Qt that reads EasyList filter rules."
+    },
+    {
+      "name": "Meal Match",
+      "year": "2023",
+      "text": "Two people rate restaurants, and the app picks the one they both want.",
+      "href": "https://anahar1.github.io/meal-match/"
+    },
+    {
+      "name": "Hangman",
+      "year": "2023",
+      "text": "Set a secret word, send the link, watch a friend sweat.",
+      "href": "https://anahar1.github.io/hangman-game/"
+    },
+    {
+      "name": "Fake account finder",
+      "year": "2023",
+      "text": "Scores Instagram profiles on followers, engagement and posting habits.",
+      "href": "https://github.com/anahar1/CSE469Honors"
+    },
+    {
+      "name": "ARORA",
+      "year": "2020–21",
+      "text": "A mobile game for mental resilience, part of an NSF-funded project at ASU."
+    }
+  ],
+  "work": [
+    {
+      "role": "Software and DevOps engineer",
+      "place": "ActualFood",
+      "when": "Aug 2024 to now",
+      "text": "Full-stack features for a nutrition platform and, since January 2026, the infrastructure underneath it: provisioning, deploys, backups and recovery. More than 300 merged pull requests so far. The details are under NDA."
+    },
+    {
+      "role": "Mobile developer",
+      "place": "Grassroot",
+      "when": "May to Aug 2024",
+      "text": "Built for both phones at once: iOS in Xcode, Android in React Native, with payments through the Stripe API."
+    },
+    {
+      "role": "Research intern",
+      "place": "Arizona State University",
+      "when": "Summer 2023",
+      "text": "Agent-based simulations on 300+ networks, run in parallel. That work grew into my thesis."
+    },
+    {
+      "role": "B.S. Computer Science, Cybersecurity",
+      "place": "Arizona State University",
+      "when": "2020 to 2024",
+      "text": "Summa cum laude, 4.0 GPA, Barrett Honors College."
+    }
+  ]
+}

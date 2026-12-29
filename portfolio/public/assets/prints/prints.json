@@ -1,0 +1,142 @@
+{
+ "apple": {
+  "layers": 73,
+  "ratio": 0.619,
+  "colours": [
+   "#5b3a21",
+   "#2f8f3e",
+   "#d7261e"
+  ]
+ },
+ "camera": {
+  "layers": 77,
+  "ratio": 0.6222,
+  "colours": [
+   "#ff3b30",
+   "#3d6fe0",
+   "#11151d",
+   "#e6eaf2",
+   "#c3cbd9",
+   "#8f9bb0"
+  ]
+ },
+ "case": {
+  "layers": 84,
+  "ratio": 0.7692,
+  "colours": [
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#2f3033",
+   "#2f3033",
+   "#2f3033",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#3a3a3c",
+   "#3a3a3c",
+   "#3a3a3c",
+   "#3a3a3c",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#b9bcc0",
+   "#3c3d40",
+   "#3c3d40",
+   "#d9a93a",
+   "#3f6fb5",
+   "#f1f1ef",
+   "#3c3d40",
+   "#3c3d40",
+   "#b3242b",
+   "#f1f1ef",
+   "#3c3d40",
+   "#f1f1ef",
+   "#e9e6df",
+   "#3f6fb5",
+   "#2f5fa8",
+   "#efeae0",
+   "#e9e6df",
+   "#3f6fb5",
+   "#b8322f",
+   "#2e7a4d",
+   "#3d3d42",
+   "#efeae0",
+   "#efeae0",
+   "#efeae0",
+   "#3c3d40",
+   "#b3242b",
+   "#3c3d40",
+   "#3c3d40",
+   "#f1f1ef",
+   "#3c3d40",
+   "#3c3d40",
+   "#94979c",
+   "#94979c",
+   "#33363d"
+  ]
+ },
+ "cone": {
+  "layers": 94,
+  "ratio": 0.625,
+  "colours": [
+   "#d9a05b",
+   "#c9793a",
+   "#a9b665",
+   "#f1e4c8"
+  ]
+ },
+ "crowd": {
+  "layers": 36,
+  "ratio": 0.6111,
+  "colours": [
+   "#ff8f6b",
+   "#e8c84a",
+   "#7fc4cf",
+   "#f3f7f5",
+   "#2b7f8c"
+  ]
+ },
+ "glasses": {
+  "layers": 45,
+  "ratio": 0.6053,
+  "colours": [
+   "#ff5a36",
+   "#7df3ff",
+   "#2b2f3a",
+   "#2b2f3a",
+   "#1b1d24",
+   "#1b1d24",
+   "#1b1d24",
+   "#9fd8ea",
+   "#9fd8ea"
+  ]
+ },
+ "harbour": {
+  "layers": 35,
+  "ratio": 0.5789,
+  "colours": [
+   "#fff4dd",
+   "#a8683a",
+   "#eaf7ff",
+   "#1e78c2",
+   "#7a4a2a",
+   "#1f7a46",
+   "#7cb850",
+   "#d2402c",
+   "#fff4dd",
+   "#e0a526",
+   "#f2c24b"
+  ]
+ }
+}
