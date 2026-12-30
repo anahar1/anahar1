@@ -1,5 +1,6 @@
 // content/builds.json + src/ → public/. Run with `npm run build`.
 import { cpSync, existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { buildSync } from "esbuild";
 
 const at = (p) => new URL(p, import.meta.url);
@@ -91,7 +92,6 @@ html = html.replace(/\{\{(\w+)\}\}/g, (_, k) => {
   if (!(k in slots)) throw new Error(`Unknown slot ${k}`);
   return slots[k];
 });
-writeFileSync(at("public/index.html"), html);
 cpSync(at("src/style.css"), at("public/assets/style.css"));
 
 buildSync({
@@ -103,6 +103,18 @@ buildSync({
   target: "es2022",
   legalComments: "linked",
 });
+
+// Browsers keep files for a while under their address. A tag made from what is
+// in the file gives every change a new address, so nobody sees an old copy.
+html = html.replace(/(href|src)="(assets\/(?:style\.css|site\.js)|Anish-Resume\.pdf)"/g, (whole, key, file) => {
+  if (!existsSync(at(`public/${file}`))) return whole;
+  const tag = createHash("sha256")
+    .update(readFileSync(at(`public/${file}`)))
+    .digest("hex")
+    .slice(0, 8);
+  return `${key}="${file}?v=${tag}"`;
+});
+writeFileSync(at("public/index.html"), html);
 
 // GitHub Pages serves a custom domain when this file is present.
 if (content.domain) writeFileSync(at("public/CNAME"), content.domain + "\n");

@@ -30,6 +30,8 @@ You scroll, it builds. Every project on the page is 3D printed on screen, bead b
 
 3. Run `npm run slice`, `npm run build`, then `npm run pictures`.
 
+After changing the résumé, run `npm run resume` and then `npm run build`, so that its link gets a new address and nobody sees a saved copy.
+
 No model yet? Leave out `print` and the page prints the project's name instead. Not finished? `"stopAt": 0.5` stops the print halfway and shows the rest as a ghost.
 
 ## Sell something
