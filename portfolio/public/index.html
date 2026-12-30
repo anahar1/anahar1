@@ -155,8 +155,8 @@
           <h2>Who’s building</h2>
           <p class="lede">By day I’m a software and DevOps engineer. The rest of the time I’m designing parts, printing them and writing the software that makes them do something.</p>
           <ol>
-          <li><h3>Software and DevOps engineer</h3><p class="where">ActualFood, Aug 2024 to now</p><p>Full-stack features for a nutrition platform and, since January 2026, the infrastructure underneath it: provisioning, deploys, backups and recovery. More than 300 merged pull requests so far. The details are under NDA.</p></li>
-          <li><h3>Mobile developer</h3><p class="where">Grassroot, May to Aug 2024</p><p>Built for both phones at once: iOS in Xcode, Android in React Native, with payments through the Stripe API.</p></li>
+          <li><h3>Software and DevOps engineer</h3><p class="where">ActualFood, Aug 2024 to now</p><p>Full-stack features for a nutrition platform and, since January 2026, the infrastructure underneath it. I rebuilt search, cut a slow data load in half and carried the app through major upgrades. More than 300 merged pull requests; the rest is under NDA.</p></li>
+          <li><h3>Mobile developer</h3><p class="where">Grassroot, May to Aug 2024</p><p>A booking and invoicing app for home-service businesses and their customers. I wrote the React Native app on my own, all 32 screens, and built scheduling, revenue charts and Stripe payments into the iOS app with a team of three.</p></li>
           <li><h3>Research intern</h3><p class="where">Arizona State University, Summer 2023</p><p>Agent-based simulations on 300+ networks, run in parallel. That work grew into my thesis.</p></li>
           <li><h3>B.S. Computer Science, Cybersecurity</h3><p class="where">Arizona State University, 2020 to 2024</p><p>Summa cum laude, 4.0 GPA, Barrett Honors College.</p></li>
           </ol>
@@ -165,14 +165,84 @@
       </section>
 
       <section class="shelf" id="shelf" data-ink="#17182c" style="--ground: #ffffff; --ink: #17182c">
-        <h2>Older things on the shelf</h2>
-        <ul>
-          <li><div><h3>Connect Campus</h3><span class="year">2024</span><p>Job matching for students, with résumé screening. Built at YHack with a team of three.</p></div></li>
-          <li><div><h3>Ad-blocking browser</h3><span class="year">2023</span><p>A desktop browser in C++ and Qt that reads EasyList filter rules.</p></div></li>
-          <li><a href="https://anahar1.github.io/meal-match/" target="_blank" rel="noopener"><h3>Meal Match</h3><span class="year">2023</span><p>Two people rate restaurants, and the app picks the one they both want.</p></a></li>
-          <li><a href="https://anahar1.github.io/hangman-game/" target="_blank" rel="noopener"><h3>Hangman</h3><span class="year">2023</span><p>Set a secret word, send the link, watch a friend sweat.</p></a></li>
-          <li><a href="https://github.com/anahar1/CSE469Honors" target="_blank" rel="noopener"><h3>Fake account finder</h3><span class="year">2023</span><p>Scores Instagram profiles on followers, engagement and posting habits.</p></a></li>
-          <li><div><h3>ARORA</h3><span class="year">2020–21</span><p>A mobile game for mental resilience, part of an NSF-funded project at ASU.</p></div></li>
+        <h2>Made by hand</h2>
+        <p class="lede">No AI wrote any of these. They were typed out line by line between 2020 and 2024, some alone and some with a team. This is where I learned how things really work.</p>
+        <ul class="pieces">
+          <li>
+            <div class="stage small" data-print="burger" data-plate="#ffe3c2" data-view="{&quot;turn&quot;:20,&quot;tilt&quot;:16}" data-poster="assets/posters/burger.webp">
+        <canvas tabindex="0" role="img" aria-label="Meal Match, 3D printed layer by layer. Drag or use the arrow keys to turn it."></canvas>
+        <noscript><img src="assets/posters/burger.webp" alt="Meal Match" /></noscript>
+      </div>
+            <div class="note">
+              <h3>Meal Match</h3>
+              <span class="year">2023</span>
+              <p>Where should we eat? Two people pick cuisines, rate the same list of restaurants, and the app settles it.</p>
+              <p class="made">React, Firebase, Yelp API</p>
+              <a href="https://anahar1.github.io/meal-match/" target="_blank" rel="noopener">Try it<span class="hide">: Meal Match</span></a>
+            </div>
+          </li>
+          <li>
+            <div class="stage small" data-print="tiles" data-plate="#dfe4ff" data-view="{&quot;turn&quot;:-10,&quot;tilt&quot;:44,&quot;zoom&quot;:1.42}" data-poster="assets/posters/tiles.webp">
+        <canvas tabindex="0" role="img" aria-label="Hangman, 3D printed layer by layer. Drag or use the arrow keys to turn it."></canvas>
+        <noscript><img src="assets/posters/tiles.webp" alt="Hangman" /></noscript>
+      </div>
+            <div class="note">
+              <h3>Hangman</h3>
+              <span class="year">2023</span>
+              <p>Three rounds, seven lives and a shared leaderboard. Or set your own secret word and send a friend the link.</p>
+              <p class="made">React, Firebase</p>
+              <a href="https://anahar1.github.io/hangman-game/" target="_blank" rel="noopener">Play it<span class="hide">: Hangman</span></a>
+            </div>
+          </li>
+          <li>
+            <div class="stage small" data-print="magnifier" data-plate="#e6defc" data-view="{&quot;turn&quot;:-24,&quot;tilt&quot;:42}" data-poster="assets/posters/magnifier.webp">
+        <canvas tabindex="0" role="img" aria-label="Fake account finder, 3D printed layer by layer. Drag or use the arrow keys to turn it."></canvas>
+        <noscript><img src="assets/posters/magnifier.webp" alt="Fake account finder" /></noscript>
+      </div>
+            <div class="note">
+              <h3>Fake account finder</h3>
+              <span class="year">2023</span>
+              <p>Crawled thousands of Instagram profiles and scored each on followers, engagement and posting habits to spot the bots.</p>
+              <p class="made">Python, REST APIs</p>
+              <a href="https://github.com/anahar1/CSE469Honors" target="_blank" rel="noopener">See the code<span class="hide">: Fake account finder</span></a>
+            </div>
+          </li>
+          <li>
+            <div class="stage small" data-print="shield" data-plate="#dfe4ff" data-view="{&quot;turn&quot;:-24,&quot;tilt&quot;:12}" data-poster="assets/posters/shield.webp">
+        <canvas tabindex="0" role="img" aria-label="Ad-blocking browser, 3D printed layer by layer. Drag or use the arrow keys to turn it."></canvas>
+        <noscript><img src="assets/posters/shield.webp" alt="Ad-blocking browser" /></noscript>
+      </div>
+            <div class="note">
+              <h3>Ad-blocking browser</h3>
+              <span class="year">2023</span>
+              <p>A desktop web browser that reads the EasyList filter rules and drops ads before they load.</p>
+              <p class="made">C++, Qt</p>
+            </div>
+          </li>
+          <li>
+            <div class="stage small" data-print="briefcase" data-plate="#f3dfcf" data-view="{&quot;turn&quot;:-26,&quot;tilt&quot;:18}" data-poster="assets/posters/briefcase.webp">
+        <canvas tabindex="0" role="img" aria-label="Connect Campus, 3D printed layer by layer. Drag or use the arrow keys to turn it."></canvas>
+        <noscript><img src="assets/posters/briefcase.webp" alt="Connect Campus" /></noscript>
+      </div>
+            <div class="note">
+              <h3>Connect Campus</h3>
+              <span class="year">2024</span>
+              <p>Matches students with jobs and helps them sharpen a résumé first. I led a team of three.</p>
+              <p class="made">React, Flask, Firebase</p>
+            </div>
+          </li>
+          <li>
+            <div class="stage small" data-print="sprout" data-plate="#dcefd2" data-view="{&quot;turn&quot;:20,&quot;tilt&quot;:18}" data-poster="assets/posters/sprout.webp">
+        <canvas tabindex="0" role="img" aria-label="ARORA, 3D printed layer by layer. Drag or use the arrow keys to turn it."></canvas>
+        <noscript><img src="assets/posters/sprout.webp" alt="ARORA" /></noscript>
+      </div>
+            <div class="note">
+              <h3>ARORA</h3>
+              <span class="year">2020–21</span>
+              <p>A mobile game that builds mental resilience, for an NSF-funded research project, with activities shaped around Hopi culture.</p>
+              <p class="made">Figma, Angular, SQL</p>
+            </div>
+          </li>
         </ul>
       </section>
 
@@ -216,12 +286,12 @@
         <li><a href="#creamica"><i style="background: #cfdca4"></i><b>Creamica Gelato</b><span>Live</span></a></li>
         <li><a href="#thesis"><i style="background: #0f4a56"></i><b>Censorship thesis</b><span>Published 2024</span></a></li>
         <li><a href="#display-glasses"><i style="background: #ffb9cd"></i><b>Display glasses</b><span>Next build</span></a></li>
-          <li><a href="#shelf"><i style="background: #fff"></i><b>Older things</b><span>2020 to 2024</span></a></li>
+          <li><a href="#shelf"><i style="background: #fff"></i><b>Made by hand</b><span>No AI, 2020 to 2024</span></a></li>
         </ul>
       </div>
     </dialog>
 
-    <script type="application/json" id="prints">{"letters":"assets/prints/letters.json","prints":{"apple":{"file":"assets/prints/apple.bin","ratio":0.619,"colours":["#5b3a21","#2f8f3e","#d7261e"]},"camera":{"file":"assets/prints/camera.bin","ratio":0.6222,"colours":["#ff3b30","#3d6fe0","#11151d","#e6eaf2","#c3cbd9","#8f9bb0"]},"case":{"file":"assets/prints/case.bin","ratio":0.7692,"colours":["#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#2f3033","#2f3033","#2f3033","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#3a3a3c","#3a3a3c","#3a3a3c","#3a3a3c","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#3c3d40","#3c3d40","#d9a93a","#3f6fb5","#f1f1ef","#3c3d40","#3c3d40","#b3242b","#f1f1ef","#3c3d40","#f1f1ef","#e9e6df","#3f6fb5","#2f5fa8","#efeae0","#e9e6df","#3f6fb5","#b8322f","#2e7a4d","#3d3d42","#efeae0","#efeae0","#efeae0","#3c3d40","#b3242b","#3c3d40","#3c3d40","#f1f1ef","#3c3d40","#3c3d40","#94979c","#94979c","#33363d"]},"cone":{"file":"assets/prints/cone.bin","ratio":0.625,"colours":["#d9a05b","#c9793a","#a9b665","#f1e4c8"]},"crowd":{"file":"assets/prints/crowd.bin","ratio":0.6111,"colours":["#ff8f6b","#e8c84a","#7fc4cf","#f3f7f5","#2b7f8c"]},"glasses":{"file":"assets/prints/glasses.bin","ratio":0.6053,"colours":["#ff5a36","#7df3ff","#2b2f3a","#2b2f3a","#1b1d24","#1b1d24","#1b1d24","#9fd8ea","#9fd8ea"]},"harbour":{"file":"assets/prints/harbour.bin","ratio":0.5789,"colours":["#fff4dd","#a8683a","#eaf7ff","#1e78c2","#7a4a2a","#1f7a46","#7cb850","#d2402c","#fff4dd","#e0a526","#f2c24b"]}}}</script>
+    <script type="application/json" id="prints">{"letters":"assets/prints/letters.json","prints":{"apple":{"file":"assets/prints/apple.bin","ratio":0.619,"colours":["#5b3a21","#2f8f3e","#d7261e"]},"briefcase":{"file":"assets/prints/briefcase.bin","ratio":0.6061,"colours":["#ffc73a","#5a2f1a","#a2572b","#5a2f1a"]},"burger":{"file":"assets/prints/burger.bin","ratio":0.6061,"colours":["#fff1cf","#e09a3e","#7a3f22","#ffc21f","#e23a2a","#5fae3c","#e09a3e"]},"camera":{"file":"assets/prints/camera.bin","ratio":0.6222,"colours":["#ff3b30","#3d6fe0","#11151d","#e6eaf2","#c3cbd9","#8f9bb0"]},"case":{"file":"assets/prints/case.bin","ratio":0.7692,"colours":["#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#2f3033","#2f3033","#2f3033","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#3a3a3c","#3a3a3c","#3a3a3c","#3a3a3c","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#3c3d40","#3c3d40","#d9a93a","#3f6fb5","#f1f1ef","#3c3d40","#3c3d40","#b3242b","#f1f1ef","#3c3d40","#f1f1ef","#e9e6df","#3f6fb5","#2f5fa8","#efeae0","#e9e6df","#3f6fb5","#b8322f","#2e7a4d","#3d3d42","#efeae0","#efeae0","#efeae0","#3c3d40","#b3242b","#3c3d40","#3c3d40","#f1f1ef","#3c3d40","#3c3d40","#94979c","#94979c","#33363d"]},"cone":{"file":"assets/prints/cone.bin","ratio":0.625,"colours":["#d9a05b","#c9793a","#a9b665","#f1e4c8"]},"crowd":{"file":"assets/prints/crowd.bin","ratio":0.6111,"colours":["#ff8f6b","#e8c84a","#7fc4cf","#f3f7f5","#2b7f8c"]},"glasses":{"file":"assets/prints/glasses.bin","ratio":0.6053,"colours":["#ff5a36","#7df3ff","#2b2f3a","#2b2f3a","#1b1d24","#1b1d24","#1b1d24","#9fd8ea","#9fd8ea"]},"harbour":{"file":"assets/prints/harbour.bin","ratio":0.5789,"colours":["#fff4dd","#a8683a","#eaf7ff","#1e78c2","#7a4a2a","#1f7a46","#7cb850","#d2402c","#fff4dd","#e0a526","#f2c24b"]},"magnifier":{"file":"assets/prints/magnifier.bin","ratio":0.6061,"colours":["#17182c","#d8331d","#aee4f2","#ffffff","#7a5cd6"]},"shield":{"file":"assets/prints/shield.bin","ratio":0.6061,"colours":["#ffffff","#d8331d","#2440e6"]},"sprout":{"file":"assets/prints/sprout.bin","ratio":0.6061,"colours":["#2f8f3e","#58b04a","#2f8f3e","#4a2a1a","#e2683c"]},"tiles":{"file":"assets/prints/tiles.bin","ratio":0.6061,"colours":["#ffffff","#2440e6","#ffffff","#ff8f6b","#ffffff","#1f7a46"]}}}</script>
     <script type="module" src="assets/site.js"></script>
   </body>
 </html>

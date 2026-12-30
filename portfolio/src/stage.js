@@ -75,7 +75,7 @@ function plate(w, d, colour) {
 }
 
 export class Stage {
-  constructor(canvas, { plate: colour, view, flat = false }) {
+  constructor(canvas, { plate: colour, view, flat = false, small = false }) {
     this.canvas = canvas;
     this.context = canvas.getContext("2d");
     this.view = { turn: 0, tilt: 25, zoom: 1, ...view };
@@ -90,7 +90,8 @@ export class Stage {
     this.scene.add(this.table);
     this.sun = new THREE.DirectionalLight("#fff6ea", 2.05);
     this.sun.castShadow = true;
-    this.sun.shadow.mapSize.set(PHONE.matches ? 1024 : 2048, PHONE.matches ? 1024 : 2048);
+    const detail = small ? 512 : PHONE.matches ? 1024 : 2048;
+    this.sun.shadow.mapSize.set(detail, detail);
     this.sun.shadow.bias = -0.0006;
     this.sun.shadow.normalBias = 0.12;
     this.sun.shadow.radius = 3;

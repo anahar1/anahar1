@@ -59,10 +59,15 @@ const build = (b) => `
       </div>
     </section>`;
 
-const shelf = (s) => {
-  const inner = `<h3>${esc(s.name)}</h3><span class="year">${esc(s.year)}</span><p>${esc(s.text)}</p>`;
-  return `<li>${s.href ? `<a href="${esc(s.href)}"${outside(s.href)}>${inner}</a>` : `<div>${inner}</div>`}</li>`;
-};
+const shelf = (s) => `<li>
+            ${stage({ ...s, id: s.print }).replace('class="stage"', 'class="stage small"')}
+            <div class="note">
+              <h3>${esc(s.name)}</h3>
+              <span class="year">${esc(s.year)}</span>
+              <p>${esc(s.text)}</p>
+              <p class="made">${esc(s.made)}</p>${s.href ? `\n              <a href="${esc(s.href)}"${outside(s.href)}>${esc(s.link)}<span class="hide">: ${esc(s.name)}</span></a>` : ""}
+            </div>
+          </li>`;
 const job = (j) =>
   `<li><h3>${esc(j.role)}</h3><p class="where">${esc(j.place)}, ${esc(j.when)}</p><p>${esc(j.text)}</p></li>`;
 const entry = (b) =>

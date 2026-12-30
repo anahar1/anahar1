@@ -323,35 +323,54 @@ details li {
 .jobs h2 {
   font-size: clamp(2.3rem, 1.2rem + 3.8vw, 4.8rem);
 }
-.shelf ul {
-  margin-top: clamp(32px, 6vh, 64px);
+.pieces {
+  margin-top: clamp(36px, 7vh, 76px);
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(28px, 4vw, 56px) clamp(24px, 4vw, 64px);
+  gap: clamp(40px, 6vw, 88px) clamp(24px, 4vw, 64px);
 }
-.shelf li > * {
+.stage.small {
+  position: relative;
+  height: clamp(220px, 21vw, 340px);
+}
+.note {
   display: grid;
   grid-template-columns: 1fr auto;
   align-items: baseline;
-  gap: 4px 12px;
-  text-decoration: none;
+  gap: 6px 12px;
+  margin-top: 14px;
+}
+.note p,
+.note a {
+  grid-column: 1 / -1;
+}
+.note .made {
+  font-weight: 700;
+}
+.note a {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+  text-decoration-color: #ff8fb0;
+}
+.note a:hover {
+  text-decoration-color: currentColor;
 }
 h3 {
   font: 750 1.4rem/1.1 var(--display);
   font-stretch: 108%;
   letter-spacing: -0.01em;
 }
-.shelf p {
-  grid-column: 1 / -1;
-}
-.shelf a h3 {
-  text-decoration: underline;
-  text-decoration-thickness: 3px;
-  text-underline-offset: 5px;
-  text-decoration-color: #ff8fb0;
-}
-.shelf a:hover h3 {
-  text-decoration-color: currentColor;
+.hide {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 
 /* Work */
@@ -541,7 +560,7 @@ dialog[open] .sheet {
 }
 
 @media (max-width: 1000px) {
-  .shelf ul {
+  .pieces {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -596,9 +615,21 @@ dialog[open] .sheet {
     width: auto;
     max-width: 34rem;
   }
-  .shelf ul {
+  .pieces {
     grid-template-columns: minmax(0, 1fr);
-    gap: 26px;
+    gap: 34px;
+  }
+  .pieces li {
+    display: grid;
+    grid-template-columns: 34% minmax(0, 1fr);
+    gap: 16px;
+    align-items: start;
+  }
+  .stage.small {
+    height: 34vw;
+  }
+  .note {
+    margin-top: 0;
   }
   .work {
     grid-template-columns: minmax(0, 1fr);

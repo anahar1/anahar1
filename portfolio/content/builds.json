@@ -157,37 +157,83 @@
   ],
   "shelf": [
     {
-      "name": "Connect Campus",
-      "year": "2024",
-      "text": "Job matching for students, with résumé screening. Built at YHack with a team of three."
-    },
-    {
-      "name": "Ad-blocking browser",
-      "year": "2023",
-      "text": "A desktop browser in C++ and Qt that reads EasyList filter rules."
-    },
-    {
       "name": "Meal Match",
       "year": "2023",
-      "text": "Two people rate restaurants, and the app picks the one they both want.",
+      "text": "Where should we eat? Two people pick cuisines, rate the same list of restaurants, and the app settles it.",
+      "made": "React, Firebase, Yelp API",
+      "print": "burger",
+      "view": {
+        "turn": 20,
+        "tilt": 16
+      },
+      "plate": "#ffe3c2",
+      "link": "Try it",
       "href": "https://anahar1.github.io/meal-match/"
     },
     {
       "name": "Hangman",
       "year": "2023",
-      "text": "Set a secret word, send the link, watch a friend sweat.",
+      "text": "Three rounds, seven lives and a shared leaderboard. Or set your own secret word and send a friend the link.",
+      "made": "React, Firebase",
+      "print": "tiles",
+      "view": {
+        "turn": -10,
+        "tilt": 44,
+        "zoom": 1.42
+      },
+      "plate": "#dfe4ff",
+      "link": "Play it",
       "href": "https://anahar1.github.io/hangman-game/"
     },
     {
       "name": "Fake account finder",
       "year": "2023",
-      "text": "Scores Instagram profiles on followers, engagement and posting habits.",
+      "text": "Crawled thousands of Instagram profiles and scored each on followers, engagement and posting habits to spot the bots.",
+      "made": "Python, REST APIs",
+      "print": "magnifier",
+      "view": {
+        "turn": -24,
+        "tilt": 42
+      },
+      "plate": "#e6defc",
+      "link": "See the code",
       "href": "https://github.com/anahar1/CSE469Honors"
+    },
+    {
+      "name": "Ad-blocking browser",
+      "year": "2023",
+      "text": "A desktop web browser that reads the EasyList filter rules and drops ads before they load.",
+      "made": "C++, Qt",
+      "print": "shield",
+      "view": {
+        "turn": -24,
+        "tilt": 12
+      },
+      "plate": "#dfe4ff"
+    },
+    {
+      "name": "Connect Campus",
+      "year": "2024",
+      "text": "Matches students with jobs and helps them sharpen a résumé first. I led a team of three.",
+      "made": "React, Flask, Firebase",
+      "print": "briefcase",
+      "view": {
+        "turn": -26,
+        "tilt": 18
+      },
+      "plate": "#f3dfcf"
     },
     {
       "name": "ARORA",
       "year": "2020–21",
-      "text": "A mobile game for mental resilience, part of an NSF-funded project at ASU."
+      "text": "A mobile game that builds mental resilience, for an NSF-funded research project, with activities shaped around Hopi culture.",
+      "made": "Figma, Angular, SQL",
+      "print": "sprout",
+      "view": {
+        "turn": 20,
+        "tilt": 18
+      },
+      "plate": "#dcefd2"
     }
   ],
   "work": [
@@ -195,13 +241,13 @@
       "role": "Software and DevOps engineer",
       "place": "ActualFood",
       "when": "Aug 2024 to now",
-      "text": "Full-stack features for a nutrition platform and, since January 2026, the infrastructure underneath it: provisioning, deploys, backups and recovery. More than 300 merged pull requests so far. The details are under NDA."
+      "text": "Full-stack features for a nutrition platform and, since January 2026, the infrastructure underneath it. I rebuilt search, cut a slow data load in half and carried the app through major upgrades. More than 300 merged pull requests; the rest is under NDA."
     },
     {
       "role": "Mobile developer",
       "place": "Grassroot",
       "when": "May to Aug 2024",
-      "text": "Built for both phones at once: iOS in Xcode, Android in React Native, with payments through the Stripe API."
+      "text": "A booking and invoicing app for home-service businesses and their customers. I wrote the React Native app on my own, all 32 screens, and built scheduling, revenue charts and Stripe payments into the iOS app with a team of three."
     },
     {
       "role": "Research intern",

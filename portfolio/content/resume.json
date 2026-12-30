@@ -1,0 +1,118 @@
+{
+  "name": "Anish",
+  "contact": [
+    { "text": "anahar1@asu.edu", "href": "mailto:anahar1@asu.edu" },
+    { "text": "LinkedIn", "href": "https://www.linkedin.com/in/anishnahar/" },
+    { "text": "github.com/anahar1", "href": "https://github.com/anahar1" },
+    { "text": "anahar1.github.io", "href": "https://anahar1.github.io" }
+  ],
+  "sections": [
+    {
+      "title": "Experience",
+      "entries": [
+        {
+          "left": "ActualFood LLC",
+          "roles": [
+            {
+              "title": "Software Engineer and DevOps Engineer",
+              "when": "Jan 2026 – Present",
+              "bullets": [
+                "Wrote about half of all commits on an internal platform that provisions servers with Terraform, configures them with Ansible, and deploys Dockerized apps from one dashboard.",
+                "Built its backup and recovery backend, live deployment dashboard, and support for custom playbooks.",
+                "Rebuilt product-wide search to handle typos, synonyms, and plurals, answering in about 1 ms over 15,000 items.",
+                "Designed a shared LLM service with structured output, retries, and usage tracking, then built an AI drafting feature on it that validates model output in code.",
+                "Carried the codebase through a major framework upgrade spanning 494 files."
+              ]
+            },
+            {
+              "title": "Software Engineer",
+              "when": "Aug 2024 – Jan 2026",
+              "bullets": [
+                "Cut database seeding time by 54% (60 s to 28 s) by replacing embedded data with references.",
+                "Delivered user profiles and onboarding end to end in Svelte, Node.js, and MongoDB, from data models to UI.",
+                "Added edit locking so that several people can work on the same records without overwriting each other.",
+                "Merged 300+ pull requests across both roles."
+              ]
+            }
+          ]
+        },
+        {
+          "left": "Grassroot, LLC",
+          "roles": [
+            {
+              "title": "Mobile Developer",
+              "when": "May 2024 – Aug 2024",
+              "bullets": [
+                "Single-handedly built a 32-screen React Native app that lets customers book home services, track jobs, and pay invoices, with push notifications and live data from Firebase.",
+                "Integrated Stripe PaymentSheet and Connect for in-app invoice payments, with platform fees added at checkout.",
+                "Built the SwiftUI booking flow, job history, and a Swift Charts revenue dashboard on a three-person iOS team."
+              ]
+            }
+          ]
+        },
+        {
+          "left": "Arizona State University",
+          "roles": [
+            {
+              "title": "Undergraduate Research Intern",
+              "when": "May 2023 – Aug 2023",
+              "bullets": [
+                "Built agent-based simulations of censorship in Python, parallelized to run on 300+ network graphs.",
+                "Analyzed 30,000+ data points from Twitter and EU datasets; the work grew into a published honors thesis."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "entries": [
+        {
+          "left": "Sentinel: video analytics for existing CCTV",
+          "right": "Python, FastAPI, ONNX, OpenCV, Docker",
+          "bullets": [
+            "Detects people in restricted areas, counts items, and tracks machine uptime, with video analysis running on site.",
+            "Counted 278 of 278 items in generated test footage; covered by 85 automated tests."
+          ]
+        },
+        {
+          "left": "Ad-Blocking Web Browser",
+          "right": "C++, Qt",
+          "bullets": ["Wrote a desktop browser that parses EasyList filter rules and blocks matching requests."]
+        },
+        {
+          "left": "Fake Instagram Account Detector",
+          "right": "Python, REST APIs",
+          "bullets": [
+            "Crawled thousands of profiles and scored them on followers, engagement, and posting habits, reaching 80% accuracy."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Education",
+      "entries": [
+        {
+          "left": "Arizona State University, Barrett Honors College",
+          "right": "Aug 2020 – May 2024",
+          "sub": "B.S. in Computer Science (Cybersecurity), GPA 4.0, summa cum laude",
+          "bullets": [
+            {
+              "text": "Honors thesis: Strategic Analysis of Censorship and Dissent",
+              "href": "https://keep.lib.asu.edu/items/192866"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Technical Skills",
+      "lines": [
+        ["Languages", "JavaScript, TypeScript, Python, Swift, Java, C++, SQL, Bash"],
+        ["Web and mobile", "Svelte, React, React Native, SwiftUI, Node.js, Meteor, Flask, Stripe, Firebase"],
+        ["Infrastructure", "Terraform, Ansible, Docker, GitLab CI, GitHub Actions, Linux, Nginx, MongoDB, MySQL"]
+      ]
+    }
+  ]
+}

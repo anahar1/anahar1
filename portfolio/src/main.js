@@ -46,11 +46,13 @@ class Build {
     this.el = el;
     this.canvas = $("canvas", el);
     this.timed = el.dataset.mode === "timed";
+    this.small = el.classList.contains("small");
     this.stop = Number(el.dataset.stop) || 1;
     this.stage = new Stage(this.canvas, {
       plate: el.dataset.plate,
       view: JSON.parse(el.dataset.view || "{}"),
       flat: Boolean(el.dataset.words),
+      small: this.small,
     });
     this.progress = 0;
     this.time = 0;
@@ -89,6 +91,7 @@ class Build {
     if (this.timed) return this.time;
     const h = innerHeight;
     const { top } = this.el.getBoundingClientRect();
+    if (this.small) return clamp((h * 0.96 - top) / (h * 0.42));
     const done = top - this.el.parentElement.getBoundingClientRect().top + h * 0.06;
     return clamp((h * 0.86 - top) / (h * 0.86 - Math.min(done, h * 0.4))) * this.stop;
   }

@@ -40,6 +40,14 @@ Add a payment link, such as one from Stripe, to a build. It becomes the main but
 "buy": { "label": "Buy one", "href": "https://buy.stripe.com/..." }
 ```
 
+## Résumé for applications
+
+The one on the site shows a first name only. For a full version as PDF and Word:
+
+```bash
+node tools/resume.cjs --name "Full Name" --add "Phone" --add "City, State" --docx --out ~/resume
+```
+
 ## Go live
 
 - **GitHub Pages:** copy what is in `public/` to the top of the `anahar1.github.io` repository.
@@ -49,8 +57,8 @@ Add a payment link, such as one from Stripe, to a build. It becomes the main but
 
 | Path | What |
 | --- | --- |
-| `content/builds.json` | All projects, older work, jobs and the contact address |
-| `content/resume.html` | The résumé. `npm run pictures` turns it into the PDF |
+| `content/builds.json` | All projects, the handmade ones (`shelf`), jobs and the contact address |
+| `content/resume.json` | The résumé. `npm run resume` turns it into the PDF on the site |
 | `slicer/` | Python. Turns shapes and STL files into toolpaths (`pip install -r slicer/requirements.txt`) |
 | `src/print.js` | Toolpaths to beads of plastic |
 | `src/stage.js` | The plate, the toolhead, light and camera |

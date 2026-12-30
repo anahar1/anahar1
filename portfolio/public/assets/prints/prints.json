@@ -8,6 +8,29 @@
    "#d7261e"
   ]
  },
+ "briefcase": {
+  "layers": 44,
+  "ratio": 0.6061,
+  "colours": [
+   "#ffc73a",
+   "#5a2f1a",
+   "#a2572b",
+   "#5a2f1a"
+  ]
+ },
+ "burger": {
+  "layers": 41,
+  "ratio": 0.6061,
+  "colours": [
+   "#fff1cf",
+   "#e09a3e",
+   "#7a3f22",
+   "#ffc21f",
+   "#e23a2a",
+   "#5fae3c",
+   "#e09a3e"
+  ]
+ },
  "camera": {
   "layers": 77,
   "ratio": 0.6222,
@@ -137,6 +160,49 @@
    "#fff4dd",
    "#e0a526",
    "#f2c24b"
+  ]
+ },
+ "magnifier": {
+  "layers": 18,
+  "ratio": 0.6061,
+  "colours": [
+   "#17182c",
+   "#d8331d",
+   "#aee4f2",
+   "#ffffff",
+   "#7a5cd6"
+  ]
+ },
+ "shield": {
+  "layers": 49,
+  "ratio": 0.6061,
+  "colours": [
+   "#ffffff",
+   "#d8331d",
+   "#2440e6"
+  ]
+ },
+ "sprout": {
+  "layers": 49,
+  "ratio": 0.6061,
+  "colours": [
+   "#2f8f3e",
+   "#58b04a",
+   "#2f8f3e",
+   "#4a2a1a",
+   "#e2683c"
+  ]
+ },
+ "tiles": {
+  "layers": 24,
+  "ratio": 0.6061,
+  "colours": [
+   "#ffffff",
+   "#2440e6",
+   "#ffffff",
+   "#ff8f6b",
+   "#ffffff",
+   "#1f7a46"
   ]
  }
 }

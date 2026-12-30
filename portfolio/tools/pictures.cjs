@@ -29,15 +29,7 @@ const types = {
   const url = `http://localhost:${server.address().port}/`;
   const browser = await chromium.launch({ args: ["--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
 
-  const doc = await browser.newPage();
-  await doc.goto(`file://${path.join(root, "content/resume.html")}`);
-  await doc.evaluate(() => document.fonts.ready);
-  await doc.pdf({
-    path: path.join(site, "Anish-Resume.pdf"),
-    preferCSSPageSize: true,
-    printBackground: true,
-    tagged: true,
-  });
+  await require("./resume.cjs")(browser);
 
   const context = await browser.newContext({ viewport: { width: 1200, height: 800 }, reducedMotion: "reduce" });
   const page = await context.newPage();

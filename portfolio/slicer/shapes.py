@@ -448,6 +448,130 @@ def harbour():
     return {"height": 39, "layer": 1.1, "bead": 1.9, "infill": 14, "bodies": bodies}
 
 
+# --- Made by hand: six small ones for the older projects ---------------------------
+
+
+def between(lo, hi, shape):
+    """A straight-sided part from one height to another."""
+    return lambda z: (shape(z) if callable(shape) else shape) if lo <= z < hi else None
+
+
+def move(shape, x=0, y=0, turn=0):
+    return affinity.translate(affinity.rotate(shape, turn, origin=(0, 0)), x, y)
+
+
+def small(height, bodies, layer=1.5):
+    return {"height": height, "layer": layer, "bead": layer * 1.65, "infill": 0, "bodies": bodies}
+
+
+def briefcase():
+    body = lambda z: rounded(82 - 0.6 * max(0, z - 44), 27 - 0.9 * max(0, z - 44), 7)
+    seam = lambda z: body(z).buffer(1.1)
+    grip = lambda z: unary_union([box(-15, -4, -9, 4), box(9, -4, 15, 4)]) if z < 60 else box(-15, -4, 15, 4)
+    return small(66, [
+        ("#ffc73a", between(27, 39, box(-7, -18, 7, -10))),
+        ("#5a2f1a", between(31, 35, seam)),
+        ("#a2572b", between(0, 50, body)),
+        ("#5a2f1a", between(50, 66, grip)),
+    ])
+
+
+def shield():
+    def half(z):
+        t = z / 74
+        return 33 if t > 0.55 else 33 * math.sin(math.pi / 2 * min(1, (t + 0.04) / 0.59)) ** 0.72
+
+    def wall(z):
+        crown = 5 * max(0, (z - 66) / 8)
+        return rounded(max(9, 2 * half(z) - crown), 15, 4)
+
+    def bar(z):
+        # a "no entry" bar across the front
+        return box(-19, -11.5, 19, -5)
+
+    return small(74, [
+        ("#ffffff", between(37, 49, bar)),
+        ("#d8331d", lambda z: (box(-math.sqrt(max(0, 25**2 - (z - 43) ** 2)), -9.6, math.sqrt(max(0, 25**2 - (z - 43) ** 2)), -4) if abs(z - 43) < 24.5 else None)),
+        ("#2440e6", between(0, 74, wall)),
+    ])
+
+
+def burger():
+    wavy = lambda r, k, a, p=0: polar(lambda t: r + a * math.sin(k * t + p), 220)
+    bun = lambda z: Point(0, 0).buffer(31 if z > 4 else 27 + z)
+    top = lambda z: Point(0, 0).buffer(33 * math.sqrt(max(0.004, 1 - ((z - 33) / 25) ** 2)))
+    spots = [(0, 0), (13, 5), (-12, 7), (4, -14), (-9, -9), (15, -9), (2, 14), (-18, -2), (20, 3)]
+
+    def seeds(z):
+        g = []
+        for x, y in spots:
+            h = 33 + 25 * math.sqrt(max(0, 1 - (x * x + y * y) / 33**2))
+            if h - 1.6 <= z < h + 1.7:
+                g.append(affinity.rotate(affinity.scale(Point(x, y).buffer(1), 3, 1.9), x * 9))
+        return unary_union(g) if g else None
+
+    return small(61, [
+        ("#fff1cf", seeds),
+        ("#e09a3e", between(0, 11, bun)),
+        ("#7a3f22", between(11, 20, lambda z: wavy(33, 17, 0.7, z))),
+        ("#ffc21f", between(20, 23, rounded(56, 56, 3))),
+        ("#e23a2a", between(23, 28, Point(0, 0).buffer(29))),
+        ("#5fae3c", between(28, 33, lambda z: wavy(34, 11, 2.4, z * 0.5))),
+        ("#e09a3e", between(33, 58, top)),
+    ])
+
+
+def tiles():
+    glyphs = letters()
+    parts = []
+    for i, (ch, tone, lift) in enumerate([("A", "#2440e6", 0), ("?", "#ff8f6b", 9), ("Z", "#1f7a46", 0)]):
+        x = (i - 1) * 42
+        g, w = glyphs[ch]
+        g = affinity.scale(g, 0.25, 0.25, origin=(0, 0))
+        a, b, c, d = g.bounds
+        g = affinity.translate(g, x - (a + c) / 2, -(b + d) / 2)
+        parts.append(("#ffffff", between(20 + lift, 24 + lift, g)))
+        parts.append((tone, between(0, 20 + lift, rounded(37, 37, 5) if not x else affinity.translate(rounded(37, 37, 5), x))))
+    return small(33, parts, 1.35)
+
+
+def magnifier():
+    card = affinity.translate(rounded(62, 78, 8), -6, 0)
+    person = unary_union([Point(-6, 13).buffer(10.5), affinity.scale(Point(-6, -20).buffer(1), 21, 18).intersection(box(-40, -21, 40, 0))])
+    ring = Point(11, 3).buffer(25).difference(Point(11, 3).buffer(18.5))
+    handle = move(rounded(38, 10, 4.5), 11 + 40 * math.cos(-0.78), 3 + 40 * math.sin(-0.78), -44.7)
+    return small(21, [
+        ("#17182c", between(12, 21, ring)),
+        ("#d8331d", between(12, 21, handle)),
+        ("#aee4f2", between(12, 15, Point(11, 3).buffer(19))),
+        ("#ffffff", between(7, 12, person)),
+        ("#7a5cd6", between(0, 7, card)),
+    ], 1.2)
+
+
+def sprout():
+    pot = lambda z: Point(0, 0).buffer(17 + z * 0.22) if z < 27 else Point(0, 0).buffer(27)
+    hollow = lambda z: pot(z).difference(Point(0, 0).buffer(20)) if z > 27 else pot(z)
+    stem = lambda z: Point(1.5 * math.sin((z - 30) / 9), 0).buffer(3)
+
+    def leaf(side, lo, reach):
+        def at(z):
+            t = (z - lo) / 22
+            if not 0 <= t < 1:
+                return None
+            wide = 11 * math.sin(math.pi * min(1, 0.1 + 0.9 * t)) ** 0.8
+            return affinity.scale(Point(side * (4 + reach * t), 0).buffer(1), 6.5, max(0.9, wide))
+        return at
+
+    return small(74, [
+        ("#2f8f3e", leaf(1, 50, 24)),
+        ("#58b04a", leaf(-1, 42, 25)),
+        ("#2f8f3e", between(30, 68, stem)),
+        ("#4a2a1a", between(27, 31, Point(0, 0).buffer(20))),
+        ("#e2683c", between(0, 36, hollow)),
+    ])
+
+
 # --- Letters ------------------------------------------------------------------
 
 FONT = {"cap": 100, "bead": 4.4, "ratio": 0.6, "layers": 9}
@@ -496,7 +620,7 @@ def letters():
     return out
 
 
-PRINTS = {"glasses": glasses, "harbour": harbour, "apple": apple, "camera": camera, "cone": cone, "crowd": crowd, "case": case}
+PRINTS = {"glasses": glasses, "harbour": harbour, "apple": apple, "camera": camera, "cone": cone, "crowd": crowd, "briefcase": briefcase, "shield": shield, "burger": burger, "tiles": tiles, "magnifier": magnifier, "sprout": sprout, "case": case}
 
 
 def model(path, options):
