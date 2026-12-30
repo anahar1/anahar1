@@ -33,7 +33,7 @@ const types = {
   await doc.goto(`file://${path.join(root, "content/resume.html")}`);
   await doc.evaluate(() => document.fonts.ready);
   await doc.pdf({
-    path: path.join(site, "Anish-Nahar-Resume.pdf"),
+    path: path.join(site, "Anish-Resume.pdf"),
     preferCSSPageSize: true,
     printBackground: true,
     tagged: true,
