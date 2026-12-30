@@ -14,7 +14,7 @@
       "view": {
         "turn": -32,
         "tilt": 27,
-        "zoom": 1.12
+        "zoom": 0.89
       },
       "ground": "#0e6b4c",
       "ink": "#f3fbf2",
@@ -37,7 +37,7 @@
       "view": {
         "turn": 28,
         "tilt": 38,
-        "zoom": 1.08
+        "zoom": 0.93
       },
       "ground": "#a9def0",
       "ink": "#0b2a4a",
@@ -61,7 +61,7 @@
       "view": {
         "turn": -52,
         "tilt": 15,
-        "zoom": 1.12
+        "zoom": 0.89
       },
       "ground": "#1b2140",
       "ink": "#eef1ff",
@@ -119,7 +119,7 @@
       "view": {
         "turn": 14,
         "tilt": 30,
-        "zoom": 1.1
+        "zoom": 0.91
       },
       "ground": "#0f4a56",
       "ink": "#f0faf7",
@@ -147,7 +147,7 @@
       "view": {
         "turn": 24,
         "tilt": 20,
-        "zoom": 1.12
+        "zoom": 0.89
       },
       "ground": "#ffb9cd",
       "ink": "#3b0a24",
@@ -179,7 +179,7 @@
       "view": {
         "turn": -10,
         "tilt": 44,
-        "zoom": 1.42
+        "zoom": 1.4
       },
       "plate": "#dfe4ff",
       "link": "Play it",

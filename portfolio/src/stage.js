@@ -203,7 +203,7 @@ export class Stage {
         high = Math.max(high, p.y);
       }
       mid += ((high + low) / 2) * d * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)) * 0.9;
-      d *= 1 + (Math.max(wide, (high - low) / 2) * view.zoom * 1.04 - 1) * 0.85;
+      d *= 1 + ((Math.max(wide, (high - low) / 2) * 1.04) / view.zoom - 1) * 0.85;
     }
   }
 
