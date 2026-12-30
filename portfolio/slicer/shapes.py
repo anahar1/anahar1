@@ -296,55 +296,40 @@ def case():
 
 
 
-# --- On the bench: display glasses ---------------------------------------------
+# --- On the bench: display glasses, sliced from the printable frame ---------------
 
 
 def glasses():
-    """A concept shape, not a drawing of the real thing."""
-    extrude = trimesh.creation.extrude_polygon
+    # the meshes are exported from the CAD project and are not kept in this repository
+    get = lambda name: trimesh.load(HERE / "meshes" / f"glasses-{name}.stl", force="mesh")
+    names = ["glass", "plano", "engine", "front", "temple_display", "temple_other", "cover_display", "cover_other", "ring_display", "ring_other", "nose_saddle"]
+    parts = {n: get(n) for n in names}
+    lo = np.min([m.bounds[0] for m in parts.values()], 0)
+    hi = np.max([m.bounds[1] for m in parts.values()], 0)
+    for m in parts.values():
+        m.apply_translation([-(lo[0] + hi[0]) / 2, -(lo[1] + hi[1]) / 2, -lo[2]])
+    # what the lens shows: a few lines of green text
+    pane = parts["glass"].bounds
+    mid, top, face = (pane[0][0] + pane[1][0]) / 2, (pane[0][2] + pane[1][2]) / 2, pane[0][1]
 
-    def wall(poly, depth, y=0):
-        # an outline in the x-z plane, given a thickness along y
-        m = extrude(poly, depth)
-        m.apply_transform(trimesh.transformations.rotation_matrix(math.pi / 2, [1, 0, 0]))
-        m.apply_translation([0, y + depth, 0])
-        return m
+    def text(z):
+        for row, (rise, width) in enumerate([(5.5, 17), (0.5, 12), (-3.6, 14.5)]):
+            if abs(z - top - rise) < (1.7 if row == 0 else 0.75):
+                return box(mid - 8.5, face - 1.4, mid - 8.5 + width, face + 0.6)
+        return None
 
-    def lens(side, grow):
-        shape = Polygon([(-23, 38), (-25, 22), (-19, 6), (-8, 1), (9, 1), (19, 7), (24, 22), (24, 38)]).buffer(4).buffer(grow)
-        return affinity.translate(affinity.scale(shape, side, 1, origin=(0, 0)), 34 * side, 3)
+    tone = {"front": "#22252e", "temple": "#22252e", "cover": "#3a3f4c", "ring": "#3a3f4c", "nose": "#4a5060", "engine": "#e2683c", "glass": "#a9d8d6", "plano": "#a9d8d6"}
 
-    rims = unary_union([lens(1, 4.6), lens(-1, 4.6), box(-14, 27, 14, 35).buffer(2)])
-    top = unary_union([rims, box(-68, 33, -58, 44).buffer(2), box(58, 33, 68, 44).buffer(2)])
-    front = top.difference(unary_union([lens(1, 0), lens(-1, 0)]))
+    def cut(m, grow):
+        # the lenses and shells are thinner than a bead, so they get a little body
+        def at(z):
+            g = section(m, z)
+            return None if g is None else g.buffer(grow)
+        return at
 
-    def temple(side):
-        # seen from the side: straight back, then a bend behind the ear
-        arm = unary_union([box(0, 34, 96, 43), Polygon([(90, 34), (96, 43), (108, 40), (122, 14), (114, 9), (102, 30)])]).buffer(1.5)
-        m = extrude(arm, 5)
-        m.apply_transform(np.array([[0, 0, 1, 0], [1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 0, 1]], float))
-        m.apply_translation([66 if side > 0 else -71, 0, 0])
-        return m
-
-    def block(w, d, h, x, y, z, r=2.5):
-        m = extrude(rounded(w, d, r), h)
-        m.apply_translation([x, y, z])
-        return m
-
-    parts = [
-        ("#ff5a36", block(6, 3, 4, 70, -4.6, 45, 1)),
-        ("#7df3ff", wall(affinity.translate(rounded(17, 11, 2), 44, 32), 2.2, -4.2)),
-        ("#2b2f3a", block(13, 62, 18, 74, 30, 31, 4)),
-        ("#2b2f3a", block(30, 5, 6, 56, -3.4, 39.5, 2)),
-        ("#1b1d24", wall(front, 6)),
-        ("#1b1d24", temple(1)),
-        ("#1b1d24", temple(-1)),
-        ("#9fd8ea", wall(lens(1, 1), 2, 2)),
-        ("#9fd8ea", wall(lens(-1, 1), 2, 2)),
-    ]
-    for _, m in parts:
-        m.apply_translation([0, -48, 0.6])
-    return {"height": 52, "layer": 1.15, "bead": 1.9, "infill": 0, "bodies": [(c, (lambda m: lambda z: section(m, z))(m)) for c, m in parts]}
+    solid = ["front", "temple_display", "temple_other", "cover_display", "cover_other", "nose_saddle", "engine", "ring_display", "ring_other", "glass", "plano"]
+    bodies = [("#4dff88", text)] + [(tone[n.split("_")[0]], cut(parts[n], 0.8 if n in ("glass", "plano") else 0.3)) for n in solid]
+    return {"height": hi[2] - lo[2], "layer": 0.95, "bead": 1.5, "infill": 0, "tolerance": 0.12, "bodies": bodies}
 
 
 # --- Hex & Harbour: three tiles, with the port boat from the design files --------

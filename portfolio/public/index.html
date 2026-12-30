@@ -14,7 +14,7 @@
     <meta name="theme-color" content="#2440e6" />
     <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
     <link rel="preload" href="assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="assets/prints/letters.json" as="fetch" crossorigin />
+    <link rel="preload" href="assets/prints/letters.json?v=6a2a70a9" as="fetch" crossorigin />
     <link rel="stylesheet" href="assets/style.css?v=d7d825bb" />
   </head>
   <body>
@@ -131,17 +131,20 @@
     </section>
 
     <section class="build" id="display-glasses" data-ink="#3b0a24" style="--ground: #ffb9cd; --ink: #3b0a24">
-      <div class="stage" data-print="glasses" data-stop="0.52" data-plate="#f79ab6" data-view="{&quot;turn&quot;:24,&quot;tilt&quot;:20,&quot;zoom&quot;:0.89}" data-poster="assets/posters/display-glasses.webp">
+      <div class="stage" data-print="glasses" data-stop="0.62" data-plate="#f79ab6" data-view="{&quot;turn&quot;:20,&quot;tilt&quot;:16,&quot;zoom&quot;:1.06}" data-poster="assets/posters/display-glasses.webp">
         <canvas tabindex="0" role="img" aria-label="Display glasses, 3D printed layer by layer. Drag or use the arrow keys to turn it."></canvas>
         <noscript><img src="assets/posters/display-glasses.webp" alt="Display glasses" /></noscript>
       </div>
-      <h2>Glasses with a screen inside</h2>
+      <h2>Your phone, at a glance</h2>
       <div class="copy">
-        <p>Next on the bench: everyday frames with a small display in view. The print stops partway because this one isn’t built yet. The faint part is the plan.</p>
+        <p>Ordinary-looking glasses with a small green display and no camera. Messages, the time, your next meeting and your live heart rate appear in the lens, so the phone can stay in your pocket.</p>
         <dl>
-          <div><dt>Status</dt><dd>Next build</dd></div>
+          <div><dt>Status</dt><dd>Working in simulation</dd></div>
+          <div><dt>Made with</dt><dd>Kotlin, C, Bluetooth, parametric CAD</dd></div>
         </dl>
+        <details><summary>How it works</summary><ul><li>The phone sends meaning, not pictures. The glasses draw it themselves, so your screens keep working when the phone is out of range.</li><li>The phone app’s preview runs the real firmware, so it shows exactly what the lens will.</li><li>Limits on brightness, heat and time live inside the glasses, where a bug in the app can’t reach them.</li><li>The frame is sliced from the real design files. The print stops partway because no hardware has been built yet. The faint part comes next.</li></ul></details>
         <p class="links"><a class="button" href="mailto:anahar1@asu.edu?subject=Display%20glasses%3A%20Follow%20this%20build">Follow this build</a></p>
+        <a class="shot" href="assets/glasses-view.webp"><img src="assets/glasses-view.webp" alt="A lens showing the time, the weather and the next meeting in green" width="1014" height="720" loading="lazy" /></a>
       </div>
     </section>
       </div>
@@ -160,7 +163,7 @@
           <li><h3>Research intern</h3><p class="where">Arizona State University, Summer 2023</p><p>Agent-based simulations on 300+ networks, run in parallel. That work grew into my thesis.</p></li>
           <li><h3>B.S. Computer Science, Cybersecurity</h3><p class="where">Arizona State University, 2020 to 2024</p><p>Summa cum laude, 4.0 GPA, Barrett Honors College.</p></li>
           </ol>
-          <p class="links"><a class="button" href="Anish-Resume.pdf?v=7b5b7591">Open my résumé (PDF)</a></p>
+          <p class="links"><a class="button" href="Anish-Resume.pdf?v=cf87096b">Open my résumé (PDF)</a></p>
         </div>
       </section>
 
@@ -285,13 +288,13 @@
         <li><a href="#sentinel"><i style="background: #1b2140"></i><b>Sentinel</b><span>Working prototype</span></a></li>
         <li><a href="#creamica"><i style="background: #cfdca4"></i><b>Creamica Gelato</b><span>Live</span></a></li>
         <li><a href="#thesis"><i style="background: #0f4a56"></i><b>Censorship thesis</b><span>Published 2024</span></a></li>
-        <li><a href="#display-glasses"><i style="background: #ffb9cd"></i><b>Display glasses</b><span>Next build</span></a></li>
+        <li><a href="#display-glasses"><i style="background: #ffb9cd"></i><b>Display glasses</b><span>Working in simulation</span></a></li>
           <li><a href="#shelf"><i style="background: #fff"></i><b>Made by hand</b><span>No AI, 2020 to 2024</span></a></li>
         </ul>
       </div>
     </dialog>
 
-    <script type="application/json" id="prints">{"letters":"assets/prints/letters.json","prints":{"apple":{"file":"assets/prints/apple.bin","ratio":0.619,"colours":["#5b3a21","#2f8f3e","#d7261e"]},"briefcase":{"file":"assets/prints/briefcase.bin","ratio":0.6061,"colours":["#ffc73a","#5a2f1a","#a2572b","#5a2f1a"]},"burger":{"file":"assets/prints/burger.bin","ratio":0.6061,"colours":["#fff1cf","#e09a3e","#7a3f22","#ffc21f","#e23a2a","#5fae3c","#e09a3e"]},"camera":{"file":"assets/prints/camera.bin","ratio":0.6222,"colours":["#ff3b30","#3d6fe0","#11151d","#e6eaf2","#c3cbd9","#8f9bb0"]},"case":{"file":"assets/prints/case.bin","ratio":0.7692,"colours":["#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#2f3033","#2f3033","#2f3033","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#3a3a3c","#3a3a3c","#3a3a3c","#3a3a3c","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#3c3d40","#3c3d40","#d9a93a","#3f6fb5","#f1f1ef","#3c3d40","#3c3d40","#b3242b","#f1f1ef","#3c3d40","#f1f1ef","#e9e6df","#3f6fb5","#2f5fa8","#efeae0","#e9e6df","#3f6fb5","#b8322f","#2e7a4d","#3d3d42","#efeae0","#efeae0","#efeae0","#3c3d40","#b3242b","#3c3d40","#3c3d40","#f1f1ef","#3c3d40","#3c3d40","#94979c","#94979c","#33363d"]},"cone":{"file":"assets/prints/cone.bin","ratio":0.625,"colours":["#d9a05b","#c9793a","#a9b665","#f1e4c8"]},"crowd":{"file":"assets/prints/crowd.bin","ratio":0.6111,"colours":["#ff8f6b","#e8c84a","#7fc4cf","#f3f7f5","#2b7f8c"]},"glasses":{"file":"assets/prints/glasses.bin","ratio":0.6053,"colours":["#ff5a36","#7df3ff","#2b2f3a","#2b2f3a","#1b1d24","#1b1d24","#1b1d24","#9fd8ea","#9fd8ea"]},"harbour":{"file":"assets/prints/harbour.bin","ratio":0.5789,"colours":["#fff4dd","#a8683a","#eaf7ff","#1e78c2","#7a4a2a","#1f7a46","#7cb850","#d2402c","#fff4dd","#e0a526","#f2c24b"]},"magnifier":{"file":"assets/prints/magnifier.bin","ratio":0.6061,"colours":["#17182c","#d8331d","#aee4f2","#ffffff","#7a5cd6"]},"shield":{"file":"assets/prints/shield.bin","ratio":0.6061,"colours":["#ffffff","#d8331d","#2440e6"]},"sprout":{"file":"assets/prints/sprout.bin","ratio":0.6061,"colours":["#2f8f3e","#58b04a","#2f8f3e","#4a2a1a","#e2683c"]},"tiles":{"file":"assets/prints/tiles.bin","ratio":0.6061,"colours":["#ffffff","#2440e6","#ffffff","#ff8f6b","#ffffff","#1f7a46"]}}}</script>
+    <script type="application/json" id="prints">{"letters":"assets/prints/letters.json?v=6a2a70a9","prints":{"apple":{"file":"assets/prints/apple.bin?v=49626b9e","ratio":0.619,"colours":["#5b3a21","#2f8f3e","#d7261e"]},"briefcase":{"file":"assets/prints/briefcase.bin?v=2e2b9170","ratio":0.6061,"colours":["#ffc73a","#5a2f1a","#a2572b","#5a2f1a"]},"burger":{"file":"assets/prints/burger.bin?v=a3cc3448","ratio":0.6061,"colours":["#fff1cf","#e09a3e","#7a3f22","#ffc21f","#e23a2a","#5fae3c","#e09a3e"]},"camera":{"file":"assets/prints/camera.bin?v=4747c042","ratio":0.6222,"colours":["#ff3b30","#3d6fe0","#11151d","#e6eaf2","#c3cbd9","#8f9bb0"]},"case":{"file":"assets/prints/case.bin?v=886714f8","ratio":0.7692,"colours":["#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#2f3033","#2f3033","#2f3033","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#3a3a3c","#3a3a3c","#3a3a3c","#3a3a3c","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#b9bcc0","#3c3d40","#3c3d40","#d9a93a","#3f6fb5","#f1f1ef","#3c3d40","#3c3d40","#b3242b","#f1f1ef","#3c3d40","#f1f1ef","#e9e6df","#3f6fb5","#2f5fa8","#efeae0","#e9e6df","#3f6fb5","#b8322f","#2e7a4d","#3d3d42","#efeae0","#efeae0","#efeae0","#3c3d40","#b3242b","#3c3d40","#3c3d40","#f1f1ef","#3c3d40","#3c3d40","#94979c","#94979c","#33363d"]},"cone":{"file":"assets/prints/cone.bin?v=e33cab47","ratio":0.625,"colours":["#d9a05b","#c9793a","#a9b665","#f1e4c8"]},"crowd":{"file":"assets/prints/crowd.bin?v=10e6bf9d","ratio":0.6111,"colours":["#ff8f6b","#e8c84a","#7fc4cf","#f3f7f5","#2b7f8c"]},"glasses":{"file":"assets/prints/glasses.bin?v=ea97065e","ratio":0.6333,"colours":["#4dff88","#22252e","#22252e","#22252e","#3a3f4c","#3a3f4c","#4a5060","#e2683c","#3a3f4c","#3a3f4c","#a9d8d6","#a9d8d6"]},"harbour":{"file":"assets/prints/harbour.bin?v=7f27d066","ratio":0.5789,"colours":["#fff4dd","#a8683a","#eaf7ff","#1e78c2","#7a4a2a","#1f7a46","#7cb850","#d2402c","#fff4dd","#e0a526","#f2c24b"]},"magnifier":{"file":"assets/prints/magnifier.bin?v=a7920dd2","ratio":0.6061,"colours":["#17182c","#d8331d","#aee4f2","#ffffff","#7a5cd6"]},"shield":{"file":"assets/prints/shield.bin?v=fffa5f61","ratio":0.6061,"colours":["#ffffff","#d8331d","#2440e6"]},"sprout":{"file":"assets/prints/sprout.bin?v=e2fd0a49","ratio":0.6061,"colours":["#2f8f3e","#58b04a","#2f8f3e","#4a2a1a","#e2683c"]},"tiles":{"file":"assets/prints/tiles.bin?v=d38d256d","ratio":0.6061,"colours":["#ffffff","#2440e6","#ffffff","#ff8f6b","#ffffff","#1f7a46"]}}}</script>
     <script type="module" src="assets/site.js?v=77cd91bb"></script>
   </body>
 </html>

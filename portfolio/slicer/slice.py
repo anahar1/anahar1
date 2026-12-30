@@ -189,8 +189,10 @@ def slice_font():
 def prints():
     here = Path(__file__).parent
     found = dict(shapes.PRINTS)
-    if not (here / "meshes" / "poker-case.json").exists():
-        found.pop("case")  # its mesh is not in the repository
+    # these two are sliced from design files that are not in the repository
+    for name, file in {"case": "poker-case.json", "glasses": "glasses-front.stl"}.items():
+        if not (here / "meshes" / file).exists():
+            found.pop(name)
     builds = json.loads((here.parent / "content" / "builds.json").read_text())["builds"]
     options = {b["print"]: b for b in builds if b.get("print")}
     for f in sorted((here / "models").glob("*.*")):

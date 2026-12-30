@@ -139,20 +139,33 @@
     {
       "id": "display-glasses",
       "name": "Display glasses",
-      "title": "Glasses with a screen inside",
-      "status": "Next build",
-      "text": "Next on the bench: everyday frames with a small display in view. The print stops partway because this one isn’t built yet. The faint part is the plan.",
+      "title": "Your phone, at a glance",
+      "status": "Working in simulation",
+      "text": "Ordinary-looking glasses with a small green display and no camera. Messages, the time, your next meeting and your live heart rate appear in the lens, so the phone can stay in your pocket.",
       "print": "glasses",
-      "stopAt": 0.52,
+      "stopAt": 0.62,
       "view": {
-        "turn": 24,
-        "tilt": 20,
-        "zoom": 0.89
+        "turn": 20,
+        "tilt": 16,
+        "zoom": 1.06
       },
       "ground": "#ffb9cd",
       "ink": "#3b0a24",
       "plate": "#f79ab6",
-      "ask": "Follow this build"
+      "ask": "Follow this build",
+      "made": "Kotlin, C, Bluetooth, parametric CAD",
+      "how": [
+        "The phone sends meaning, not pictures. The glasses draw it themselves, so your screens keep working when the phone is out of range.",
+        "The phone app’s preview runs the real firmware, so it shows exactly what the lens will.",
+        "Limits on brightness, heat and time live inside the glasses, where a bug in the app can’t reach them.",
+        "The frame is sliced from the real design files. The print stops partway because no hardware has been built yet. The faint part comes next."
+      ],
+      "shot": {
+        "src": "assets/glasses-view.webp",
+        "alt": "A lens showing the time, the weather and the next meeting in green",
+        "width": 1014,
+        "height": 720
+      }
     }
   ],
   "shelf": [

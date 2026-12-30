@@ -8,6 +8,14 @@ const read = (p) => readFileSync(at(p), "utf8");
 const content = JSON.parse(read("content/builds.json"));
 const prints = JSON.parse(read("public/assets/prints/prints.json"));
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// A tag made from what is in a file gives every change a new address, so
+// nobody sees an old copy that their browser kept.
+const versioned = (file) => {
+  const tag = createHash("sha256")
+    .update(readFileSync(at(`public/${file}`)))
+    .digest("hex");
+  return `${file}?v=${tag.slice(0, 8)}`;
+};
 const url = content.domain ? `https://${content.domain}/` : content.url;
 
 const outside = (href) => (/^https?:/.test(href) ? ' target="_blank" rel="noopener"' : "");
@@ -76,7 +84,7 @@ const entry = (b) =>
 
 const used = {};
 for (const [name, p] of Object.entries(prints))
-  used[name] = { file: `assets/prints/${name}.bin`, ratio: p.ratio, colours: p.colours };
+  used[name] = { file: versioned(`assets/prints/${name}.bin`), ratio: p.ratio, colours: p.colours };
 
 const slots = {
   url,
@@ -85,7 +93,7 @@ const slots = {
   shelf: content.shelf.map(shelf).join("\n          "),
   work: content.work.map(job).join("\n          "),
   list: content.builds.map(entry).join("\n        "),
-  prints: JSON.stringify({ letters: "assets/prints/letters.json", prints: used }).replace(/</g, "\\u003c"),
+  prints: JSON.stringify({ letters: versioned("assets/prints/letters.json"), prints: used }).replace(/</g, "\\u003c"),
 };
 let html = read("src/index.html");
 html = html.replace(/\{\{(\w+)\}\}/g, (_, k) => {
@@ -104,16 +112,10 @@ buildSync({
   legalComments: "linked",
 });
 
-// Browsers keep files for a while under their address. A tag made from what is
-// in the file gives every change a new address, so nobody sees an old copy.
-html = html.replace(/(href|src)="(assets\/(?:style\.css|site\.js)|Anish-Resume\.pdf)"/g, (whole, key, file) => {
-  if (!existsSync(at(`public/${file}`))) return whole;
-  const tag = createHash("sha256")
-    .update(readFileSync(at(`public/${file}`)))
-    .digest("hex")
-    .slice(0, 8);
-  return `${key}="${file}?v=${tag}"`;
-});
+html = html.replace(
+  /(href|src)="(assets\/(?:style\.css|site\.js|prints\/letters\.json)|Anish-Resume\.pdf)"/g,
+  (whole, key, file) => (existsSync(at(`public/${file}`)) ? `${key}="${versioned(file)}"` : whole),
+);
 writeFileSync(at("public/index.html"), html);
 
 // GitHub Pages serves a custom domain when this file is present.

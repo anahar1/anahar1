@@ -66,6 +66,6 @@ node tools/resume.cjs --name "Full Name" --add "Phone" --add "City, State" --doc
 | `src/stage.js` | The plate, the toolhead, light and camera |
 | `src/main.js` | Scrolling, dragging, and the print-your-name box |
 
-The design file behind the poker case is not in this repository, so `slice` leaves that print as it is.
+The design files behind the poker case and the glasses are not in this repository, so `slice` leaves those prints as they are.
 
 Fonts: Anybody and Atkinson Hyperlegible Next, both under the SIL Open Font License.

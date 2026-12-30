@@ -42,7 +42,7 @@ function html() {
 @font-face{font-family:C;font-style:italic;src:url(${font("400-italic")})}
 @page{size:Letter;margin:.5in .6in}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font:10.5pt/1.24 C,Calibri,sans-serif;color:#000;font-variant-ligatures:none}
+body{font:10.4pt/1.2 C,Calibri,sans-serif;color:#000;font-variant-ligatures:none}
 a{color:inherit;text-decoration:none}
 h1{font-size:23pt;line-height:1.05;text-align:center}
 header p{text-align:center;margin-top:3pt}
@@ -124,7 +124,7 @@ async function word() {
     sections: [
       {
         properties: {
-          page: { size: { width: 12240, height: 15840 }, margin: { top: 640, bottom: 600, left: 864, right: 864 } },
+          page: { size: { width: 12240, height: 15840 }, margin: { top: 560, bottom: 500, left: 864, right: 864 } },
         },
         children,
       },

@@ -1,10 +1,22 @@
 {
   "name": "Anish",
   "contact": [
-    { "text": "anahar1@asu.edu", "href": "mailto:anahar1@asu.edu" },
-    { "text": "LinkedIn", "href": "https://www.linkedin.com/in/anishnahar/" },
-    { "text": "github.com/anahar1", "href": "https://github.com/anahar1" },
-    { "text": "anahar1.github.io", "href": "https://anahar1.github.io" }
+    {
+      "text": "anahar1@asu.edu",
+      "href": "mailto:anahar1@asu.edu"
+    },
+    {
+      "text": "LinkedIn",
+      "href": "https://www.linkedin.com/in/anishnahar/"
+    },
+    {
+      "text": "github.com/anahar1",
+      "href": "https://github.com/anahar1"
+    },
+    {
+      "text": "anahar1.github.io",
+      "href": "https://anahar1.github.io"
+    }
   ],
   "sections": [
     {
@@ -69,6 +81,14 @@
       "title": "Projects",
       "entries": [
         {
+          "left": "Smart Display Glasses",
+          "right": "Kotlin, C, Bluetooth LE, ESP32-S3, CAD",
+          "bullets": [
+            "Designing camera-free glasses that show messages, calendar, and live heart rate in the lens; the Android app and firmware run end to end in simulation ahead of the first hardware build.",
+            "Built the firmware as portable C that doubles as the app’s simulator, with 110+ tests and 1.5M rounds of fuzzing."
+          ]
+        },
+        {
           "left": "Sentinel: video analytics for existing CCTV",
           "right": "Python, FastAPI, ONNX, OpenCV, Docker",
           "bullets": [
@@ -80,13 +100,6 @@
           "left": "Ad-Blocking Web Browser",
           "right": "C++, Qt",
           "bullets": ["Wrote a desktop browser that parses EasyList filter rules and blocks matching requests."]
-        },
-        {
-          "left": "Fake Instagram Account Detector",
-          "right": "Python, REST APIs",
-          "bullets": [
-            "Crawled thousands of profiles and scored them on followers, engagement, and posting habits, reaching 80% accuracy."
-          ]
         }
       ]
     },
